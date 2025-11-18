@@ -1,0 +1,119 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Weekly Schedule</title>
+
+    <style>
+        body {
+            font-family: Arial, sans-serif;
+            background-color: #fafafa;
+            padding: 40px;
+        }
+
+        h1 {
+            text-align: center;
+            font-size: 40px;
+            margin-bottom: 40px;
+        }
+
+        #grid {
+            display: grid;
+            grid-template-columns: 120px repeat(5, 1fr);
+            gap: 15px;
+        }
+
+        .time-box {
+            padding: 15px;
+            background-color: #dcecf7;
+            border-radius: 20px;
+            font-weight: bold;
+            text-align: center;
+        }
+
+        
+        .day-box {
+            padding: 15px;
+            background-color: #efc3f5;
+            border-radius: 20px;
+            font-weight: bold;
+            text-align: center;
+        }
+
+      
+        .cell {
+            padding: 20px;
+            background-color: #f3f3f3;
+            border-radius: 20px;
+        }
+
+        
+        .mon { background-color: #efc3f5; }
+        .tue { background-color: #dbc7aa; }
+        .wed { background-color: #f8c9e5; }
+        .thu { background-color: #dbc7aa; }
+        .fri { background-color: #efc3f5; }
+
+        
+        #grid > div:last-child {
+            grid-column: 1 / -1;
+            background-color: #08b7c6;
+            padding: 20px;
+            border-radius: 20px;
+            font-size: 18px;
+            font-weight: bold;
+        }
+    </style>
+</head>
+<body>
+
+    <h1>Weekly Schedule</h1>
+
+    <div id="grid">
+
+        
+        <div></div>
+
+       
+        <div class="day-box mon">Monday</div>
+        <div class="day-box tue">Tuesday</div>
+        <div class="day-box wed">Wednesday</div>
+        <div class="day-box thu">Thursday</div>
+        <div class="day-box fri">Friday</div>
+
+        
+        <div class="time-box">08:00</div>
+        <div class="cell mon"></div><div class="cell tue"></div><div class="cell wed"></div><div class="cell thu"></div><div class="cell fri"></div>
+
+        <div class="time-box">09:00</div>
+        <div class="cell mon"></div><div class="cell tue"></div><div class="cell wed"></div><div class="cell thu"></div><div class="cell fri"></div>
+
+        <div class="time-box">10:00</div>
+        <div class="cell mon"></div><div class="cell tue"></div><div class="cell wed"></div><div class="cell thu"></div><div class="cell fri"></div>
+
+        <div class="time-box">11:00</div>
+        <div class="cell mon"></div><div class="cell tue"></div><div class="cell wed"></div><div class="cell thu"></div><div class="cell fri"></div>
+
+        <div class="time-box">12:00</div>
+        <div class="cell mon"></div><div class="cell tue"></div><div class="cell wed"></div><div class="cell thu"></div><div class="cell fri"></div>
+
+        <div class="time-box">13:00</div>
+        <div class="cell mon"></div><div class="cell tue"></div><div class="cell wed"></div><div class="cell thu"></div><div class="cell fri"></div>
+
+        <div class="time-box">14:00</div>
+        <div class="cell mon"></div><div class="cell tue"></div><div class="cell wed"></div><div class="cell thu"></div><div class="cell fri"></div>
+
+        <div class="time-box">15:00</div>
+        <div class="cell mon"></div><div class="cell tue"></div><div class="cell wed"></div><div class="cell thu"></div><div class="cell fri"></div>
+
+        <div class="time-box">16:00</div>
+        <div class="cell mon"></div><div class="cell tue"></div><div class="cell wed"></div><div class="cell thu"></div><div class="cell fri"></div>
+
+        
+        <div>Note:</div>
+
+    </div>
+
+</body>
+</html>
